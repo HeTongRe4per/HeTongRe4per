@@ -28,10 +28,10 @@ I'm HeTongRe4per and I am a student from Shaanxi, China with a passion for codin
 ### 📖 Latest Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
+- [我对音乐的想法](https://www.hetong-re4per.com/posts/thoughts-on-music/)
 - [修复 mihomo 核心端口 access permissions 问题](https://www.hetong-re4per.com/posts/fix-mihomo-core-port-is-used/)
 - [将 Waline 数据库从 LeanCloud 迁移到Neon](https://www.hetong-re4per.com/posts/migrate-database-to-neon/)
 - [记一次 OpenPGP 到 Card 的使用](https://www.hetong-re4per.com/posts/record-of-using-openpgp-to-card/)
-- [使用 Cloudflare 创建一个属于自己的 DoH](https://www.hetong-re4per.com/posts/how-to-have-your-own-doh/)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🚀 Activity Graph:
